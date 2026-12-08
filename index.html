@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>베이스볼 클래식</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+
+    <!-- 타이틀 -->
+    <section id="scr-title" class="screen active">
+      <div class="title-bg"></div>
+      <div class="title-box">
+        <div class="title-sub">LUDIBOX × YEONSUNG UNIV.</div>
+        <h1 class="title-main">BASEBALL<br>CLASSIC</h1>
+        <div class="title-kr">베이스볼 클래식</div>
+        <div class="title-btns">
+          <button class="btn big primary" data-act="goto-setup">게임 시작</button>
+          <button class="btn big" data-act="open-rules">게임 방법</button>
+          <button class="btn big ghost" data-act="toggle-sound" id="btn-sound">효과음 켜짐</button>
+        </div>
+      </div>
+      <div class="title-teams" id="title-teams"></div>
+    </section>
+
+    <!-- 경기 설정 -->
+    <section id="scr-setup" class="screen">
+      <div class="setup-wrap">
+        <h2 class="scr-h">경기 설정</h2>
+        <div class="setup-row">
+          <div class="setup-label">게임 모드</div>
+          <div class="seg" id="seg-mode">
+            <button data-v="cpu" class="on">1인 (컴퓨터 대전)</button>
+            <button data-v="2p">2인 (한 화면 대전)</button>
+            <button data-v="watch">관전 (컴퓨터끼리)</button>
+          </div>
+        </div>
+        <div class="setup-row">
+          <div class="setup-label">이닝 수</div>
+          <div class="seg" id="seg-inn">
+            <button data-v="3">3이닝 (약 5분)</button>
+            <button data-v="5" class="on">5이닝 (약 10분)</button>
+            <button data-v="7">7이닝</button>
+            <button data-v="9">9이닝 (정식)</button>
+          </div>
+        </div>
+        <div class="setup-row" id="row-myside">
+          <div class="setup-label">내 팀 위치</div>
+          <div class="seg" id="seg-side">
+            <button data-v="home" class="on">홈 (말 공격, 왼쪽 빨강 레인)</button>
+            <button data-v="away">원정 (초 공격, 오른쪽 파랑 레인)</button>
+          </div>
+        </div>
+        <div class="team-picks">
+          <div class="team-pick-col">
+            <div class="pick-title home">홈팀 <small>HOME · 말 공격</small> <span class="pick-who" id="who-home"></span></div>
+            <div class="team-tiles" id="tiles-home"></div>
+          </div>
+          <div class="vs-big">VS</div>
+          <div class="team-pick-col">
+            <div class="pick-title away">원정팀 <small>AWAY · 초 공격</small> <span class="pick-who" id="who-away"></span></div>
+            <div class="team-tiles" id="tiles-away"></div>
+          </div>
+        </div>
+        <div class="setup-foot">
+          <button class="btn" data-act="goto-title">◀ 처음으로</button>
+          <button class="btn primary big" data-act="goto-lineup">다음: 선수 구성 ▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 라인업 -->
+    <section id="scr-lineup" class="screen">
+      <div class="lineup-wrap">
+        <h2 class="scr-h" id="lineup-title">선수 구성</h2>
+        <div class="lineup-hint">선발 투수와 포수를 고르고, 타순을 바꾸려면 <b>타자 두 명을 차례로 클릭</b>하세요. (벤치 선수와도 교체 가능)</div>
+        <div class="lineup-body" id="lineup-body"></div>
+        <div class="setup-foot">
+          <button class="btn" data-act="goto-setup">◀ 이전</button>
+          <button class="btn primary big" data-act="lineup-next" id="btn-lineup-next">경기 시작 ▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 경기 -->
+    <section id="scr-game" class="screen">
+      <div id="board-wrap">
+        <div id="board">
+          <img src="assets/board.png" class="board-img" alt="">
+          <div id="ov-score"></div>
+          <div id="ov-tokens"></div>
+          <div id="ov-event"></div>
+        </div>
+      </div>
+      <div id="panel">
+        <div id="hud">
+          <div class="hud-inning" id="hud-inning">1회초</div>
+          <div class="hud-outs"><span>OUT</span><i></i><i></i><i></i></div>
+          <div class="hud-score" id="hud-score"></div>
+          <button class="btn small ghost" data-act="open-rules">규칙</button>
+          <button class="btn small ghost" data-act="open-menu">메뉴</button>
+        </div>
+        <div id="teambars"></div>
+        <div id="matchup">
+          <div class="mu-side" id="mu-pitcher"></div>
+          <div class="mu-mid" id="mu-mid"></div>
+          <div class="mu-side" id="mu-batter"></div>
+        </div>
+        <div id="action"></div>
+        <div id="log"></div>
+      </div>
+      <div id="banner"></div>
+      <div id="toast-wrap"></div>
+    </section>
+
+    <!-- 공용 오버레이 -->
+    <div id="cover" class="overlay"></div>
+    <div id="modal" class="overlay"></div>
+    <div id="rules" class="overlay"></div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/rules.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

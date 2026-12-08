@@ -1,0 +1,604 @@
+﻿[
+    {
+        "team":  "bear",
+        "role":  "p",
+        "idx":  1,
+        "src":  "01.png",
+        "out":  "chars/bear/p1.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "p",
+        "idx":  2,
+        "src":  "02.png",
+        "out":  "chars/bear/p2.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "p",
+        "idx":  3,
+        "src":  "03.png",
+        "out":  "chars/bear/p3.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "p",
+        "idx":  4,
+        "src":  "04.png",
+        "out":  "chars/bear/p4.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "p",
+        "idx":  5,
+        "src":  "05.png",
+        "out":  "chars/bear/p5.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "p",
+        "idx":  6,
+        "src":  "06.png",
+        "out":  "chars/bear/p6.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "p",
+        "idx":  7,
+        "src":  "07.png",
+        "out":  "chars/bear/p7.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "p",
+        "idx":  8,
+        "src":  "08.png",
+        "out":  "chars/bear/p8.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "p",
+        "idx":  9,
+        "src":  "09.png",
+        "out":  "chars/bear/p9.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "b",
+        "idx":  1,
+        "src":  "01.png",
+        "out":  "chars/bear/b1.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "b",
+        "idx":  2,
+        "src":  "02.png",
+        "out":  "chars/bear/b2.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "b",
+        "idx":  3,
+        "src":  "03.png",
+        "out":  "chars/bear/b3.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "b",
+        "idx":  4,
+        "src":  "04.png",
+        "out":  "chars/bear/b4.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "b",
+        "idx":  5,
+        "src":  "05.png",
+        "out":  "chars/bear/b5.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "b",
+        "idx":  6,
+        "src":  "06.png",
+        "out":  "chars/bear/b6.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "b",
+        "idx":  7,
+        "src":  "07.png",
+        "out":  "chars/bear/b7.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "b",
+        "idx":  8,
+        "src":  "08.png",
+        "out":  "chars/bear/b8.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "b",
+        "idx":  9,
+        "src":  "09.png",
+        "out":  "chars/bear/b9.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "b",
+        "idx":  10,
+        "src":  "10.png",
+        "out":  "chars/bear/b10.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "b",
+        "idx":  11,
+        "src":  "11.png",
+        "out":  "chars/bear/b11.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "c",
+        "idx":  1,
+        "src":  "1.png",
+        "out":  "chars/bear/c1.jpg"
+    },
+    {
+        "team":  "bear",
+        "role":  "c",
+        "idx":  2,
+        "src":  "2.png",
+        "out":  "chars/bear/c2.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "p",
+        "idx":  1,
+        "src":  "1.png",
+        "out":  "chars/dog/p1.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "p",
+        "idx":  2,
+        "src":  "2.png",
+        "out":  "chars/dog/p2.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "p",
+        "idx":  3,
+        "src":  "3.png",
+        "out":  "chars/dog/p3.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "p",
+        "idx":  4,
+        "src":  "4.png",
+        "out":  "chars/dog/p4.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "p",
+        "idx":  5,
+        "src":  "5.png",
+        "out":  "chars/dog/p5.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "p",
+        "idx":  6,
+        "src":  "6.png",
+        "out":  "chars/dog/p6.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "p",
+        "idx":  7,
+        "src":  "7.png",
+        "out":  "chars/dog/p7.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "p",
+        "idx":  8,
+        "src":  "8.png",
+        "out":  "chars/dog/p8.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "p",
+        "idx":  9,
+        "src":  "9.png",
+        "out":  "chars/dog/p9.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "b",
+        "idx":  1,
+        "src":  "1.png",
+        "out":  "chars/dog/b1.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "b",
+        "idx":  2,
+        "src":  "2.png",
+        "out":  "chars/dog/b2.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "b",
+        "idx":  3,
+        "src":  "3.png",
+        "out":  "chars/dog/b3.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "b",
+        "idx":  4,
+        "src":  "4.png",
+        "out":  "chars/dog/b4.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "b",
+        "idx":  5,
+        "src":  "5.png",
+        "out":  "chars/dog/b5.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "b",
+        "idx":  6,
+        "src":  "6.png",
+        "out":  "chars/dog/b6.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "b",
+        "idx":  7,
+        "src":  "7.png",
+        "out":  "chars/dog/b7.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "b",
+        "idx":  8,
+        "src":  "8.png",
+        "out":  "chars/dog/b8.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "b",
+        "idx":  9,
+        "src":  "9.png",
+        "out":  "chars/dog/b9.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "b",
+        "idx":  10,
+        "src":  "10.png",
+        "out":  "chars/dog/b10.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "b",
+        "idx":  11,
+        "src":  "11.png",
+        "out":  "chars/dog/b11.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "c",
+        "idx":  1,
+        "src":  "1.png",
+        "out":  "chars/dog/c1.jpg"
+    },
+    {
+        "team":  "dog",
+        "role":  "c",
+        "idx":  2,
+        "src":  "2.png",
+        "out":  "chars/dog/c2.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "p",
+        "idx":  1,
+        "src":  "1.png",
+        "out":  "chars/bird/p1.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "p",
+        "idx":  2,
+        "src":  "2.png",
+        "out":  "chars/bird/p2.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "p",
+        "idx":  3,
+        "src":  "3.png",
+        "out":  "chars/bird/p3.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "p",
+        "idx":  4,
+        "src":  "4.png",
+        "out":  "chars/bird/p4.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "p",
+        "idx":  5,
+        "src":  "5.png",
+        "out":  "chars/bird/p5.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "p",
+        "idx":  6,
+        "src":  "6.png",
+        "out":  "chars/bird/p6.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "p",
+        "idx":  7,
+        "src":  "7.png",
+        "out":  "chars/bird/p7.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  1,
+        "src":  "01.png",
+        "out":  "chars/bird/b1.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  2,
+        "src":  "02.png",
+        "out":  "chars/bird/b2.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  3,
+        "src":  "03.png",
+        "out":  "chars/bird/b3.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  4,
+        "src":  "04.png",
+        "out":  "chars/bird/b4.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  5,
+        "src":  "05.png",
+        "out":  "chars/bird/b5.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  6,
+        "src":  "06.png",
+        "out":  "chars/bird/b6.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  7,
+        "src":  "07.png",
+        "out":  "chars/bird/b7.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  8,
+        "src":  "08.png",
+        "out":  "chars/bird/b8.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  9,
+        "src":  "09.png",
+        "out":  "chars/bird/b9.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  10,
+        "src":  "10.png",
+        "out":  "chars/bird/b10.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  11,
+        "src":  "11.png",
+        "out":  "chars/bird/b11.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "b",
+        "idx":  12,
+        "src":  "12.png",
+        "out":  "chars/bird/b12.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "c",
+        "idx":  1,
+        "src":  "1.png",
+        "out":  "chars/bird/c1.jpg"
+    },
+    {
+        "team":  "bird",
+        "role":  "c",
+        "idx":  2,
+        "src":  "2.png",
+        "out":  "chars/bird/c2.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "p",
+        "idx":  1,
+        "src":  "01. 메인쿤.png",
+        "out":  "chars/cat/p1.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "p",
+        "idx":  2,
+        "src":  "02. 뱅갈.png",
+        "out":  "chars/cat/p2.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "p",
+        "idx":  3,
+        "src":  "03. 러시안 블루.png",
+        "out":  "chars/cat/p3.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "p",
+        "idx":  4,
+        "src":  "04. 오리엔탈 숏헤어.png",
+        "out":  "chars/cat/p4.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "p",
+        "idx":  5,
+        "src":  "05. 노르웨이 숲.png",
+        "out":  "chars/cat/p5.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "p",
+        "idx":  6,
+        "src":  "06. 오시캣.png",
+        "out":  "chars/cat/p6.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "p",
+        "idx":  7,
+        "src":  "07. 봄베이.png",
+        "out":  "chars/cat/p7.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "p",
+        "idx":  8,
+        "src":  "08. 라가머핀.png",
+        "out":  "chars/cat/p8.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "p",
+        "idx":  9,
+        "src":  "09. 아비시니안.png",
+        "out":  "chars/cat/p9.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "b",
+        "idx":  1,
+        "src":  "01. 터키시 앙고라.png",
+        "out":  "chars/cat/b1.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "b",
+        "idx":  2,
+        "src":  "02. 스핑크스.png",
+        "out":  "chars/cat/b2.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "b",
+        "idx":  3,
+        "src":  "03. 이집션 마우.png",
+        "out":  "chars/cat/b3.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "b",
+        "idx":  4,
+        "src":  "04. 샴.png",
+        "out":  "chars/cat/b4.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "b",
+        "idx":  5,
+        "src":  "06. 아메리칸 컬.png",
+        "out":  "chars/cat/b5.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "b",
+        "idx":  6,
+        "src":  "07. 랙돌.png",
+        "out":  "chars/cat/b6.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "b",
+        "idx":  7,
+        "src":  "08. 먼치킨.png",
+        "out":  "chars/cat/b7.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "b",
+        "idx":  8,
+        "src":  "09. 코리안 숏.png",
+        "out":  "chars/cat/b8.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "b",
+        "idx":  9,
+        "src":  "10. 터키시 반.png",
+        "out":  "chars/cat/b9.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "b",
+        "idx":  10,
+        "src":  "11. 아메리칸 숏.png",
+        "out":  "chars/cat/b10.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "c",
+        "idx":  1,
+        "src":  "1.png",
+        "out":  "chars/cat/c1.jpg"
+    },
+    {
+        "team":  "cat",
+        "role":  "c",
+        "idx":  2,
+        "src":  "2.png",
+        "out":  "chars/cat/c2.jpg"
+    }
+]

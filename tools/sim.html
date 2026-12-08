@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>밸런스 시뮬레이터</title>
+<style>body{font-family:sans-serif;padding:16px;background:#fff;color:#111}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:4px 8px;text-align:right}</style>
+</head><body>
+<h1>베이스볼 클래식 밸런스 시뮬레이터</h1>
+<p>경기 수 <input id="n" value="400" size="5"> 이닝 <input id="inn" value="9" size="3"> <button onclick="run()">실행</button></p>
+<pre id="out"></pre>
+<script src="../js/data.js"></script>
+<script src="../js/engine.js"></script>
+<script src="../js/ai.js"></script>
+<script>
+function run() {
+  var N = +document.getElementById('n').value, inn = +document.getElementById('inn').value;
+  var keys = BC.TEAM_ORDER, res = {}, tot = { R: 0, H: 0, HR: 0, K: 0, BB: 0, SB: 0, games: 0, ties: 0, xinn: 0, pa: 0 };
+  var wins = {}; keys.forEach(function (k) { wins[k] = { w: 0, l: 0, t: 0, R: 0, RA: 0 }; });
+  var outcomes = {};
+  var origApply = BC.Game.prototype._apply;
+  BC.Game.prototype._apply = function (r, pt) { outcomes[r] = (outcomes[r] || 0) + 1; tot.pa++; return origApply.call(this, r, pt); };
+  for (var i = 0; i < N; i++) {
+    var a = keys[i % 4], h = keys[(i + 1 + Math.floor(i / 4) % 3) % 4];
+    var g = BC.AI.simulate(a, h, inn);
+    tot.games++;
+    ['away', 'home'].forEach(function (s) { var t = g.sides[s]; tot.R += t.R; tot.H += t.H; tot.HR += t.stats.HR; tot.K += t.stats.K; tot.BB += t.stats.BB; tot.SB += t.stats.SB; });
+    if (g.inning > inn) tot.xinn++;
+    var A = g.sides.away, H = g.sides.home;
+    wins[a].R += A.R; wins[a].RA += H.R; wins[h].R += H.R; wins[h].RA += A.R;
+    if (!g.winner) { tot.ties++; wins[a].t++; wins[h].t++; }
+    else { var W = g.sides[g.winner].key, L = g.sides[g.winner === 'away' ? 'home' : 'away'].key; wins[W].w++; wins[L].l++; }
+  }
+  BC.Game.prototype._apply = origApply;
+  var o = [];
+  o.push('경기당 팀 평균 득점: ' + (tot.R / tot.games / 2).toFixed(2) + '  안타: ' + (tot.H / tot.games / 2).toFixed(2) + '  홈런: ' + (tot.HR / tot.games / 2).toFixed(2) + '  삼진: ' + (tot.K / tot.games / 2).toFixed(2) + '  볼넷: ' + (tot.BB / tot.games / 2).toFixed(2) + '  도루: ' + (tot.SB / tot.games / 2).toFixed(2));
+  o.push('연장: ' + (tot.xinn / tot.games * 100).toFixed(1) + '%  무승부: ' + (tot.ties / tot.games * 100).toFixed(1) + '%');
+  o.push('\n타석 결과 분포 (총 ' + tot.pa + ')');
+  Object.keys(outcomes).sort().forEach(function (k) { o.push('  ' + k + ': ' + (outcomes[k] / tot.pa * 100).toFixed(1) + '%'); });
+  o.push('\n팀 성적');
+  keys.forEach(function (k) { var w = wins[k]; o.push('  ' + BC.TEAMS[k].name + ': ' + w.w + '승 ' + w.l + '패 ' + w.t + '무  승률 ' + (w.w / Math.max(1, w.w + w.l)).toFixed(3) + '  득점 ' + w.R + ' 실점 ' + w.RA); });
+  document.getElementById('out').textContent = o.join('\n');
+  window.lastSim = o.join('\n');
+  return window.lastSim;
+}
+</script>
+</body></html>
